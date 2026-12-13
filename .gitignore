@@ -1,0 +1,13 @@
+# Credenciales
+Php/config.php
+.env
+
+# Respaldos de base de datos con datos reales de usuarios
+*.sql
+!database/schema.sql
+
+# Sistema / editor
+.vs/
+.vscode/
+Thumbs.db
+.DS_Store
